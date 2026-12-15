@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wearable-icp"
+version = "0.1.0"
+description = "Illustrative model of a secured closed-loop countermeasure for fluid shift in microgravity"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Murad Garamollayev" }]
+dependencies = ["numpy==2.5.5", "matplotlib==3.11.2", "cryptography==51.0.1"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "ruff==0.17.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "wearable-icp-closed-loop-security"
+type: software
+authors:
+  - family-names: Garamollayev
+    given-names: Murad
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Adaptive Fluid Redistribution and Intracranial Pressure Stabilization Architecture for Long-Duration Spaceflight"
+  authors:
+    - family-names: Garamollayev
+      given-names: Murad
+    - family-names: Salayev
+      given-names: Arif
+    - family-names: Alizade
+      given-names: Nuran
+    - family-names: Aliyeva
+      given-names: Sevinj
+  collection-title: "77th International Astronautical Congress (IAC 2026)"
+  conference:
+    name: "77th International Astronautical Congress"
+    city: Antalya
+    country: TR
+  year: 2026
+  notes: "IAC-26,A1,IP,99,x108105"
